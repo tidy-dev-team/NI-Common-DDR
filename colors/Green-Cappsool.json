@@ -1,0 +1,142 @@
+{
+  "$collection": "🟩 Green [Cappsool]",
+  "$extends": "Mode",
+  "$note": "Only overridden tokens are listed. All other tokens inherit the Mode default.",
+  "$wip": true,
+  "$wipNote": "Dark-mode values are not yet confirmed.",
+  "Accent": {
+    "$type": "color",
+    "$value": {
+      "light": "#E8FAF4",
+      "dark": "#E8FAF4"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Turquoise/Turquoise-100",
+      "dark": "Turquoise/Turquoise-100"
+    }
+  },
+  "Accent-Subtle": {
+    "$type": "color",
+    "$value": {
+      "light": "#FFF8E6",
+      "dark": "#FFF8E6"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Yellow/Yellow-100",
+      "dark": "Yellow/Yellow-100"
+    }
+  },
+  "Primary": {
+    "$type": "color",
+    "$value": {
+      "light": "#07946D",
+      "dark": "#07946D"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Emerald Green/Green- 100",
+      "dark": "Emerald Green/Green- 100"
+    }
+  },
+  "Secondary": {
+    "$type": "color",
+    "$value": {
+      "light": "#04C58F",
+      "dark": "#04C58F"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Emerald Green/Green- 50",
+      "dark": "Emerald Green/Green- 50"
+    }
+  },
+  "Tertiary": {
+    "$type": "color",
+    "$value": {
+      "light": "#FFB401",
+      "dark": "#FFB401"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Yellow/Yellow-300",
+      "dark": "Yellow/Yellow-300"
+    }
+  },
+  "Shade": {
+    "$type": "color",
+    "$value": {
+      "light": "#02553F",
+      "dark": "#02553F"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Emerald Green/Green- 300",
+      "dark": "Emerald Green/Green- 300"
+    }
+  },
+  "Saturated": {
+    "$type": "color",
+    "$value": {
+      "light": "#007A58",
+      "dark": "#007A58"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Emerald Green/Green- 200",
+      "dark": "Emerald Green/Green- 200"
+    }
+  },
+  "CTA": {
+    "$type": "color",
+    "$value": {
+      "light": "#07946D",
+      "dark": "#07946D"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Emerald Green/Green- 100",
+      "dark": "Emerald Green/Green- 100"
+    }
+  },
+  "Component colors/Footer-Bg": {
+    "$type": "color",
+    "$value": {
+      "light": "#02553F",
+      "dark": "#4A4A4A"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Emerald Green/Green- 300",
+      "dark": "Grayscale/Gray-850"
+    }
+  }
+}

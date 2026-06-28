@@ -1,0 +1,197 @@
+{
+  "$collection": "🟡 Top10-Yellow",
+  "$extends": "Mode",
+  "$note": "Only overridden tokens are listed. All other tokens inherit the Mode default.",
+  "Accent": {
+    "$type": "color",
+    "$value": {
+      "light": "#E8F3FB",
+      "dark": "#303D45"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Blue/Blue-100",
+      "dark": "Blue/Blue-500-Muted-1"
+    }
+  },
+  "Accent-Subtle": {
+    "$type": "color",
+    "$value": {
+      "light": "#F2F8FD",
+      "dark": "#3B4144"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Blue/Blue-50",
+      "dark": "Blue/Blue-500-Muted-2"
+    }
+  },
+  "Primary": {
+    "$type": "color",
+    "$value": {
+      "light": "#106197",
+      "dark": "#86CFFF"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Blue/Blue-400",
+      "dark": "Blue/Blue-200"
+    }
+  },
+  "Secondary": {
+    "$type": "color",
+    "$value": {
+      "light": "#FFCD55",
+      "dark": "#E8A401"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Yellow/Yellow-200",
+      "dark": "Yellow/Yellow-400"
+    }
+  },
+  "Tertiary": {
+    "$type": "color",
+    "$value": {
+      "light": "#16CA92",
+      "dark": "#108F68"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Turquoise/Turquoise-300",
+      "dark": "Turquoise/Turquoise-400"
+    }
+  },
+  "Shade": {
+    "$type": "color",
+    "$value": {
+      "light": "#B58001",
+      "dark": "#E8A401"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Yellow/Yellow-500",
+      "dark": "Yellow/Yellow-400"
+    }
+  },
+  "Saturated": {
+    "$type": "color",
+    "$value": {
+      "light": "#106197",
+      "dark": "#147DC2"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Blue/Blue-400",
+      "dark": "Blue/Blue-300"
+    }
+  },
+  "CTA": {
+    "$type": "color",
+    "$value": {
+      "light": "#FFB401",
+      "dark": "#FFCD55"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Yellow/Yellow-300",
+      "dark": "Yellow/Yellow-200"
+    }
+  },
+  "Component colors/Reviews": {
+    "$type": "color",
+    "$value": {
+      "light": "{Element}",
+      "dark": "{Element}"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$raw": true
+  },
+  "Component colors/Button/Contained/Fg": {
+    "$type": "color",
+    "$value": {
+      "light": "{Black-Black}",
+      "dark": "{Black-Black}"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$raw": true
+  },
+  "Component colors/Button/Outlined/Fg": {
+    "$type": "color",
+    "$value": {
+      "light": "{Body-1}",
+      "dark": "{Body-1}"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$raw": true
+  },
+  "Component colors/Button/Outlined/Fg-Hover": {
+    "$type": "color",
+    "$value": {
+      "light": "{Body-3}",
+      "dark": "{Body-3}"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$raw": true
+  },
+  "Component colors/Button/Ghost/Fg": {
+    "$type": "color",
+    "$value": {
+      "light": "{Body-1}",
+      "dark": "{Body-1}"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$raw": true
+  },
+  "Component colors/Button/Ghost/Fg-Hover": {
+    "$type": "color",
+    "$value": {
+      "light": "{Body-3}",
+      "dark": "{Body-3}"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$raw": true
+  }
+}

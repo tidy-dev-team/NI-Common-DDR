@@ -1,0 +1,215 @@
+{
+  "Size": {
+    "heroXl": {
+      "$type": "number",
+      "$value": 64,
+      "$description": "💎 Token: heroXl\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4492:42189",
+        "com.figma.scopes": [
+          "FONT_SIZE"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "heroLg": {
+      "$type": "number",
+      "$value": 48,
+      "$description": "💎 Token: heroLg\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:8554:77693",
+        "com.figma.scopes": [
+          "FONT_SIZE"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "heroMd": {
+      "$type": "number",
+      "$value": 40,
+      "$description": "💎 Token: heroMd\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4492:42190",
+        "com.figma.scopes": [
+          "FONT_SIZE"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "heroSm": {
+      "$type": "number",
+      "$value": 36,
+      "$description": "💎 Token: heroSm\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4492:42188",
+        "com.figma.scopes": [
+          "FONT_SIZE"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "headingXl": {
+      "$type": "number",
+      "$value": 32,
+      "$description": "💎 Token: headingXl\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:5834:34524",
+        "com.figma.scopes": [
+          "FONT_SIZE"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "headingLg": {
+      "$type": "number",
+      "$value": 28,
+      "$description": "💎 Token: headingLg\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:11182:284",
+        "com.figma.scopes": [
+          "FONT_SIZE"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "headingMd": {
+      "$type": "number",
+      "$value": 24,
+      "$description": "💎 Token: headingMd\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4492:42187",
+        "com.figma.scopes": [
+          "FONT_SIZE"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "headingSm": {
+      "$type": "number",
+      "$value": 20,
+      "$description": "💎 Token: headingSm\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4492:40806",
+        "com.figma.scopes": [
+          "FONT_SIZE"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "bodyLg": {
+      "$type": "number",
+      "$value": 18,
+      "$description": "💎 Token: bodyLg\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4492:42185",
+        "com.figma.scopes": [
+          "FONT_SIZE"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "bodyMd": {
+      "$type": "number",
+      "$value": 16,
+      "$description": "💎 Token: bodyMd\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4492:42184",
+        "com.figma.scopes": [
+          "FONT_SIZE"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "bodySm": {
+      "$type": "number",
+      "$value": 14,
+      "$description": "💎 Token: bodySm\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4492:42181",
+        "com.figma.scopes": [
+          "FONT_SIZE"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "label": {
+      "$type": "number",
+      "$value": 12,
+      "$description": "💎 Token: label\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4492:42182",
+        "com.figma.scopes": [
+          "FONT_SIZE"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "caption": {
+      "$type": "number",
+      "$value": 10,
+      "$description": "💎 Token: caption\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:5395:44228",
+        "com.figma.scopes": [
+          "FONT_SIZE"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "captionSm": {
+      "$type": "number",
+      "$value": 8,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:16036:26196",
+        "com.figma.scopes": [
+          "ALL_SCOPES"
+        ],
+        "com.figma.isOverride": true
+      }
+    }
+  },
+  "Weight": {
+    "Regular": {
+      "$type": "string",
+      "$value": "Regular",
+      "$description": "💎 Token: Regular\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4492:40805",
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.type": "string",
+        "com.figma.isOverride": true
+      }
+    },
+    "SemiBold": {
+      "$type": "string",
+      "$value": "SemiBold",
+      "$description": "💎 Token: SemiBold\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4492:42191",
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.type": "string",
+        "com.figma.isOverride": true
+      }
+    },
+    "Bold": {
+      "$type": "string",
+      "$value": "Bold",
+      "$description": "💎 Token: Bold\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4492:42192",
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.type": "string",
+        "com.figma.isOverride": true
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "Mode 1"
+  }
+}

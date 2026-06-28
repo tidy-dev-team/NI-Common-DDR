@@ -1,0 +1,274 @@
+{
+  "Spacing": {
+    "Spacing-0": {
+      "$type": "number",
+      "$value": 0,
+      "$description": "💎 Token: Spacing-0\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1880:58576",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "Spacing-2": {
+      "$type": "number",
+      "$value": 2,
+      "$description": "💎 Token: Spacing-2\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1880:58577",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "Spacing-4": {
+      "$type": "number",
+      "$value": 4,
+      "$description": "💎 Token: Spacing-4\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1880:58578",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "Spacing-8": {
+      "$type": "number",
+      "$value": 8,
+      "$description": "💎 Token: Spacing-8\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1880:58579",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "Spacing-12": {
+      "$type": "number",
+      "$value": 12,
+      "$description": "💎 Token: Spacing-12\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1880:58580",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "Spacing-16": {
+      "$type": "number",
+      "$value": 16,
+      "$description": "💎 Token: Spacing-16\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1880:58581",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "Spacing-20": {
+      "$type": "number",
+      "$value": 20,
+      "$description": "💎 Token: Spacing-20\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2223:4023",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "Spacing-24": {
+      "$type": "number",
+      "$value": 24,
+      "$description": "💎 Token: Spacing-24\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1880:58582",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "Spacing-32": {
+      "$type": "number",
+      "$value": 32,
+      "$description": "💎 Token: Spacing-32\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1880:58583",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "Spacing-36": {
+      "$type": "number",
+      "$value": 36,
+      "$description": "💎 Token: Spacing-36\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1880:58584",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "Spacing-40": {
+      "$type": "number",
+      "$value": 40,
+      "$description": "💎 Token: Spacing-40\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1880:58585",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "Spacing-48": {
+      "$type": "number",
+      "$value": 48,
+      "$description": "💎 Token: Spacing-48\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1880:58586",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "Spacing-72": {
+      "$type": "number",
+      "$value": 72,
+      "$description": "💎 Token: Spacing-72\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1950:75088",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ],
+        "com.figma.isOverride": true
+      }
+    }
+  },
+  "Border Radius": {
+    "Border Radius-0": {
+      "$type": "number",
+      "$value": 0,
+      "$description": "💎 Token: Border Radius-0\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1882:58587",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "Border Radius-2": {
+      "$type": "number",
+      "$value": 2,
+      "$description": "💎 Token: Border Radius-2\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1882:58591",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "Border Radius-4": {
+      "$type": "number",
+      "$value": 4,
+      "$description": "💎 Token: Border Radius-4\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1882:58588",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "Border Radius-8": {
+      "$type": "number",
+      "$value": 8,
+      "$description": "💎 Token: Border Radius-8\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1882:58589",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "Border Radius-16": {
+      "$type": "number",
+      "$value": 16,
+      "$description": "💎 Token: Border Radius-16\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1950:75086",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "Border Radius-20": {
+      "$type": "number",
+      "$value": 20,
+      "$description": "💎 Token: Border Radius-20\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:3585:16877",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "Border Radius-40": {
+      "$type": "number",
+      "$value": 40,
+      "$description": "💎 Token: Border Radius-40\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2966:264336",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.isOverride": true
+      }
+    },
+    "Border Radius-circle": {
+      "$type": "number",
+      "$value": 80,
+      "$description": "💎 Token: Border Radius-circle\n\n➡️ Hex: #undefined\n\n💧 Opacity: NaN%\n\n🌎 Global color: undefined",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:6273:79103",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.isOverride": true
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "value"
+  }
+}

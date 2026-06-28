@@ -1,0 +1,137 @@
+{
+  "$collection": "🟣 Simplify",
+  "$extends": "Mode",
+  "$note": "Only overridden tokens are listed. All other tokens inherit the Mode default.",
+  "Accent": {
+    "$type": "color",
+    "$value": {
+      "light": "#EEE9F7",
+      "dark": "#3A3045"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Purple/Purple-100",
+      "dark": "Purple/Purple-500-Muted-1"
+    }
+  },
+  "Accent-Subtle": {
+    "$type": "color",
+    "$value": {
+      "light": "#F9F7FC",
+      "dark": "#403B44"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Purple/Purple-50",
+      "dark": "Purple/Purple-500-Muted-2"
+    }
+  },
+  "Primary": {
+    "$type": "color",
+    "$value": {
+      "light": "#4D00AE",
+      "dark": "#C8B0E6"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Purple/Purple-300",
+      "dark": "Purple/Purple-200"
+    }
+  },
+  "Secondary": {
+    "$type": "color",
+    "$value": {
+      "light": "#C8B0E6",
+      "dark": "#3A0083"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Purple/Purple-200",
+      "dark": "Purple/Purple-400"
+    }
+  },
+  "Tertiary": {
+    "$type": "color",
+    "$value": {
+      "light": "#3A0083",
+      "dark": "#4D00AE"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Purple/Purple-400",
+      "dark": "Purple/Purple-300"
+    }
+  },
+  "Shade": {
+    "$type": "color",
+    "$value": {
+      "light": "#23004E",
+      "dark": "#4D00AE"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Purple/Purple-500",
+      "dark": "Purple/Purple-300"
+    }
+  },
+  "Saturated": {
+    "$type": "color",
+    "$value": {
+      "light": "#4D00AE",
+      "dark": "#C8B0E6"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Purple/Purple-300",
+      "dark": "Purple/Purple-200"
+    }
+  },
+  "CTA": {
+    "$type": "color",
+    "$value": {
+      "light": "#4D00AE",
+      "dark": "#C8B0E6"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Purple/Purple-300",
+      "dark": "Purple/Purple-200"
+    }
+  },
+  "Component colors/Reviews": {
+    "$type": "color",
+    "$value": {
+      "light": "{Element}",
+      "dark": "{Element}"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$raw": true
+  }
+}

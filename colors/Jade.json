@@ -1,0 +1,127 @@
+{
+  "$collection": "🚧 WIP - Jade",
+  "$extends": "Mode",
+  "$note": "Only overridden tokens are listed. All other tokens inherit the Mode default.",
+  "$wip": true,
+  "$wipNote": "Dark-mode brand colors are not yet confirmed.",
+  "Accent": {
+    "$type": "color",
+    "$value": {
+      "light": "#E8F9E6",
+      "dark": "#314530"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Green/Green-100",
+      "dark": "Green/Green-500-Muted-1"
+    }
+  },
+  "Accent-Subtle": {
+    "$type": "color",
+    "$value": {
+      "light": "#F4FCF3",
+      "dark": "#3C443B"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Green/Green-50",
+      "dark": "Green/Green-500-Muted-2"
+    }
+  },
+  "Primary": {
+    "$type": "color",
+    "$value": {
+      "light": "#09553D",
+      "dark": "#63DBB6"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Turquoise/Turquoise-500",
+      "dark": "Turquoise/Turquoise-200"
+    }
+  },
+  "Secondary": {
+    "$type": "color",
+    "$value": {
+      "light": "#108F68",
+      "dark": "#108F68"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Turquoise/Turquoise-400",
+      "dark": "Turquoise/Turquoise-400"
+    }
+  },
+  "Tertiary": {
+    "$type": "color",
+    "$value": {
+      "light": "#93E28D",
+      "dark": "#0E8806"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Green/Green-200",
+      "dark": "Green/Green-400"
+    }
+  },
+  "Shade": {
+    "$type": "color",
+    "$value": {
+      "light": "#108F68",
+      "dark": "#108F68"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Turquoise/Turquoise-400",
+      "dark": "Turquoise/Turquoise-400"
+    }
+  },
+  "Saturated": {
+    "$type": "color",
+    "$value": {
+      "light": "#0E8806",
+      "dark": "#93E28D"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Green/Green-400",
+      "dark": "Green/Green-200"
+    }
+  },
+  "CTA": {
+    "$type": "color",
+    "$value": {
+      "light": "#09553D",
+      "dark": "#63DBB6"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Turquoise/Turquoise-500",
+      "dark": "Turquoise/Turquoise-200"
+    }
+  }
+}

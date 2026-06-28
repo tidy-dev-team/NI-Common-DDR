@@ -1,0 +1,142 @@
+{
+  "$collection": "🟪 Purple [Cappsool]",
+  "$extends": "Mode",
+  "$note": "Only overridden tokens are listed. All other tokens inherit the Mode default.",
+  "$wip": true,
+  "$wipNote": "Dark-mode values are not yet confirmed.",
+  "Accent": {
+    "$type": "color",
+    "$value": {
+      "light": "#E4DFF9",
+      "dark": "#E4DFF9"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Lavender Purple/Purple- 50",
+      "dark": "Lavender Purple/Purple- 50"
+    }
+  },
+  "Accent-Subtle": {
+    "$type": "color",
+    "$value": {
+      "light": "#FFF8E6",
+      "dark": "#FFF8E6"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Yellow/Yellow-100",
+      "dark": "Yellow/Yellow-100"
+    }
+  },
+  "Primary": {
+    "$type": "color",
+    "$value": {
+      "light": "#8068F0",
+      "dark": "#8068F0"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Lavender Purple/Purple- 200",
+      "dark": "Lavender Purple/Purple- 200"
+    }
+  },
+  "Secondary": {
+    "$type": "color",
+    "$value": {
+      "light": "#C2B2FF",
+      "dark": "#C2B2FF"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Lavender Purple/Purple- 100",
+      "dark": "Lavender Purple/Purple- 100"
+    }
+  },
+  "Tertiary": {
+    "$type": "color",
+    "$value": {
+      "light": "#FFB401",
+      "dark": "#FFB401"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Yellow/Yellow-300",
+      "dark": "Yellow/Yellow-300"
+    }
+  },
+  "Shade": {
+    "$type": "color",
+    "$value": {
+      "light": "#5E45DC",
+      "dark": "#5E45DC"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Lavender Purple/Purple- 300",
+      "dark": "Lavender Purple/Purple- 300"
+    }
+  },
+  "Saturated": {
+    "$type": "color",
+    "$value": {
+      "light": "#3B20C4",
+      "dark": "#3B20C4"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Lavender Purple/Purple- 400",
+      "dark": "Lavender Purple/Purple- 400"
+    }
+  },
+  "CTA": {
+    "$type": "color",
+    "$value": {
+      "light": "#8068F0",
+      "dark": "#8068F0"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Lavender Purple/Purple- 200",
+      "dark": "Lavender Purple/Purple- 200"
+    }
+  },
+  "Component colors/Footer-Bg": {
+    "$type": "color",
+    "$value": {
+      "light": "#5E45DC",
+      "dark": "#4A4A4A"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Lavender Purple/Purple- 300",
+      "dark": "Grayscale/Gray-850"
+    }
+  }
+}

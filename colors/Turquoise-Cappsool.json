@@ -1,0 +1,142 @@
+{
+  "$collection": "🛻 Turquoise [Cappsool]",
+  "$extends": "Mode",
+  "$note": "Only overridden tokens are listed. All other tokens inherit the Mode default.",
+  "$wip": true,
+  "$wipNote": "Dark-mode values are not yet confirmed.",
+  "Accent": {
+    "$type": "color",
+    "$value": {
+      "light": "#E1F9FF",
+      "dark": "#E1F9FF"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Aqua Turquoise/Turquoise- 100",
+      "dark": "Aqua Turquoise/Turquoise- 100"
+    }
+  },
+  "Accent-Subtle": {
+    "$type": "color",
+    "$value": {
+      "light": "#FFF8E6",
+      "dark": "#FFF8E6"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Yellow/Yellow-100",
+      "dark": "Yellow/Yellow-100"
+    }
+  },
+  "Primary": {
+    "$type": "color",
+    "$value": {
+      "light": "#03A2BB",
+      "dark": "#03A2BB"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Aqua Turquoise/Turquoise- 300",
+      "dark": "Aqua Turquoise/Turquoise- 300"
+    }
+  },
+  "Secondary": {
+    "$type": "color",
+    "$value": {
+      "light": "#74D9E8",
+      "dark": "#74D9E8"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Aqua Turquoise/Turquoise- 200",
+      "dark": "Aqua Turquoise/Turquoise- 200"
+    }
+  },
+  "Tertiary": {
+    "$type": "color",
+    "$value": {
+      "light": "#077B8D",
+      "dark": "#077B8D"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Aqua Turquoise/Turquoise- 500",
+      "dark": "Aqua Turquoise/Turquoise- 500"
+    }
+  },
+  "Shade": {
+    "$type": "color",
+    "$value": {
+      "light": "#077B8D",
+      "dark": "#077B8D"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Aqua Turquoise/Turquoise- 500",
+      "dark": "Aqua Turquoise/Turquoise- 500"
+    }
+  },
+  "Saturated": {
+    "$type": "color",
+    "$value": {
+      "light": "#0092A8",
+      "dark": "#0092A8"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Aqua Turquoise/Turquoise- 400",
+      "dark": "Aqua Turquoise/Turquoise- 400"
+    }
+  },
+  "CTA": {
+    "$type": "color",
+    "$value": {
+      "light": "#03A2BB",
+      "dark": "#03A2BB"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Aqua Turquoise/Turquoise- 300",
+      "dark": "Aqua Turquoise/Turquoise- 300"
+    }
+  },
+  "Component colors/Footer-Bg": {
+    "$type": "color",
+    "$value": {
+      "light": "#077B8D",
+      "dark": "#4A4A4A"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Aqua Turquoise/Turquoise- 500",
+      "dark": "Grayscale/Gray-850"
+    }
+  }
+}

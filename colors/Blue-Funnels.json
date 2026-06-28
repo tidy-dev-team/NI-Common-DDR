@@ -1,0 +1,137 @@
+{
+  "$collection": "🔵 Blue [Funnels]",
+  "$extends": "Mode",
+  "$note": "Only overridden tokens are listed. All other tokens inherit the Mode default.",
+  "Accent": {
+    "$type": "color",
+    "$value": {
+      "light": "#D6E6FF",
+      "dark": "#373F5F"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Blue (Funnels)/Blue-100",
+      "dark": "Blue (Funnels)/Blue-500-Muted-1"
+    }
+  },
+  "Accent-Subtle": {
+    "$type": "color",
+    "$value": {
+      "light": "#FBFBFF",
+      "dark": "#444859"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Blue (Funnels)/Blue-50",
+      "dark": "Blue (Funnels)/Blue-500-Muted-2"
+    }
+  },
+  "Primary": {
+    "$type": "color",
+    "$value": {
+      "light": "#2979FF",
+      "dark": "#9CC2FF"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Blue (Funnels)/Blue-300",
+      "dark": "Blue (Funnels)/Blue-200"
+    }
+  },
+  "Secondary": {
+    "$type": "color",
+    "$value": {
+      "light": "#5FA0FF",
+      "dark": "#0B5CFF"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Blue (Funnels)/Blue-250",
+      "dark": "Blue (Funnels)/Blue-400"
+    }
+  },
+  "Tertiary": {
+    "$type": "color",
+    "$value": {
+      "light": "#0004BC",
+      "dark": "#373F5F"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Blue (Funnels)/Blue-600",
+      "dark": "Blue (Funnels)/Blue-500-Muted-1"
+    }
+  },
+  "Shade": {
+    "$type": "color",
+    "$value": {
+      "light": "#373F5F",
+      "dark": "#5FA0FF"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Blue (Funnels)/Blue-500-Muted-1",
+      "dark": "Blue (Funnels)/Blue-250"
+    }
+  },
+  "Saturated": {
+    "$type": "color",
+    "$value": {
+      "light": "#003CFF",
+      "dark": "#2979FF"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Blue (Funnels)/Blue-500",
+      "dark": "Blue (Funnels)/Blue-300"
+    }
+  },
+  "CTA": {
+    "$type": "color",
+    "$value": {
+      "light": "#2979FF",
+      "dark": "#9CC2FF"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Blue (Funnels)/Blue-300",
+      "dark": "Blue (Funnels)/Blue-200"
+    }
+  },
+  "Component colors/Reviews": {
+    "$type": "color",
+    "$value": {
+      "light": "{Element}",
+      "dark": "{Element}"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$raw": true
+  }
+}

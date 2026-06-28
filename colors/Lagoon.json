@@ -1,0 +1,137 @@
+{
+  "$collection": "👗 Lagoon",
+  "$extends": "Mode",
+  "$note": "Only overridden tokens are listed. All other tokens inherit the Mode default.",
+  "Accent": {
+    "$type": "color",
+    "$value": {
+      "light": "#E8F3FB",
+      "dark": "#303D45"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Blue/Blue-100",
+      "dark": "Blue/Blue-500-Muted-1"
+    }
+  },
+  "Accent-Subtle": {
+    "$type": "color",
+    "$value": {
+      "light": "#F2F8FD",
+      "dark": "#3B4144"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Blue/Blue-50",
+      "dark": "Blue/Blue-500-Muted-2"
+    }
+  },
+  "Primary": {
+    "$type": "color",
+    "$value": {
+      "light": "#0C4B75",
+      "dark": "#147DC2"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Blue/Blue-500",
+      "dark": "Blue/Blue-300"
+    }
+  },
+  "Secondary": {
+    "$type": "color",
+    "$value": {
+      "light": "#147DC2",
+      "dark": "#106197"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Blue/Blue-300",
+      "dark": "Blue/Blue-400"
+    }
+  },
+  "Tertiary": {
+    "$type": "color",
+    "$value": {
+      "light": "#16CA92",
+      "dark": "#108F68"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Turquoise/Turquoise-300",
+      "dark": "Turquoise/Turquoise-400"
+    }
+  },
+  "Shade": {
+    "$type": "color",
+    "$value": {
+      "light": "#106197",
+      "dark": "#147DC2"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Blue/Blue-400",
+      "dark": "Blue/Blue-300"
+    }
+  },
+  "Saturated": {
+    "$type": "color",
+    "$value": {
+      "light": "#147DC2",
+      "dark": "#86CFFF"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Blue/Blue-300",
+      "dark": "Blue/Blue-200"
+    }
+  },
+  "CTA": {
+    "$type": "color",
+    "$value": {
+      "light": "#0C4B75",
+      "dark": "#86CFFF"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Blue/Blue-500",
+      "dark": "Blue/Blue-200"
+    }
+  },
+  "Component colors/Reviews": {
+    "$type": "color",
+    "$value": {
+      "light": "{Saturated}",
+      "dark": "{Element}"
+    },
+    "$override": {
+      "light": false,
+      "dark": true
+    },
+    "$raw": true
+  }
+}

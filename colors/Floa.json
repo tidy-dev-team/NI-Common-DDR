@@ -1,0 +1,80 @@
+{
+  "$collection": "🌈 Floa",
+  "$extends": "Mode",
+  "$note": "Only overridden tokens are listed. All other tokens inherit the Mode default.",
+  "Accent": {
+    "$type": "color",
+    "$value": {
+      "light": "#E8FAF4",
+      "dark": "#E8FAF4"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Turquoise/Turquoise-100",
+      "dark": "Turquoise/Turquoise-100"
+    }
+  },
+  "Accent-Subtle": {
+    "$type": "color",
+    "$value": {
+      "light": "#FFF5FA",
+      "dark": "#FFF5FA"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Pink/Pink-75",
+      "dark": "Pink/Pink-75"
+    }
+  },
+  "Primary": {
+    "$type": "color",
+    "$value": {
+      "light": "#009FFF",
+      "dark": "#009FFF"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Blue/Blue-275",
+      "dark": "Blue/Blue-275"
+    }
+  },
+  "Secondary": {
+    "$type": "color",
+    "$value": {
+      "light": "#16CA92",
+      "dark": "#16CA92"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Turquoise/Turquoise-300",
+      "dark": "Turquoise/Turquoise-300"
+    }
+  },
+  "CTA": {
+    "$type": "color",
+    "$value": {
+      "light": "#16CA92",
+      "dark": "#16CA92"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Turquoise/Turquoise-300",
+      "dark": "Turquoise/Turquoise-300"
+    }
+  }
+}

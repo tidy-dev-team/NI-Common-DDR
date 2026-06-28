@@ -1,0 +1,80 @@
+{
+  "$collection": "🌈 Lemonade",
+  "$extends": "Mode",
+  "$note": "Only overridden tokens are listed. All other tokens inherit the Mode default.",
+  "Accent": {
+    "$type": "color",
+    "$value": {
+      "light": "#FFEDF6",
+      "dark": "#FFEDF6"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Hot Pink/Hot Pink-50",
+      "dark": "Hot Pink/Hot Pink-50"
+    }
+  },
+  "Accent-Subtle": {
+    "$type": "color",
+    "$value": {
+      "light": "#FFF5FA",
+      "dark": "#FFF5FA"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Pink/Pink-75",
+      "dark": "Pink/Pink-75"
+    }
+  },
+  "Primary": {
+    "$type": "color",
+    "$value": {
+      "light": "#FF0083",
+      "dark": "#FF0083"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Hot Pink/Hot Pink-300",
+      "dark": "Hot Pink/Hot Pink-300"
+    }
+  },
+  "Secondary": {
+    "$type": "color",
+    "$value": {
+      "light": "#4A4A4A",
+      "dark": "#4A4A4A"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Grayscale/Gray-850",
+      "dark": "Grayscale/Gray-850"
+    }
+  },
+  "CTA": {
+    "$type": "color",
+    "$value": {
+      "light": "#FF0083",
+      "dark": "#FF0083"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Hot Pink/Hot Pink-300",
+      "dark": "Hot Pink/Hot Pink-300"
+    }
+  }
+}

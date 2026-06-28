@@ -1,0 +1,125 @@
+{
+  "$collection": "🔴 Top10-Funnel united",
+  "$extends": "Mode",
+  "$note": "Only overridden tokens are listed. All other tokens inherit the Mode default.",
+  "Accent": {
+    "$type": "color",
+    "$value": {
+      "light": "#FCF7F8",
+      "dark": "#453C3D"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Magenta/Magenta-50",
+      "dark": "Magenta/Magenta-500-Muted-2"
+    }
+  },
+  "Accent-Subtle": {
+    "$type": "color",
+    "$value": {
+      "light": "#FFEDF0",
+      "dark": "#453C3D"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Magenta/Magenta-100",
+      "dark": "Magenta/Magenta-500-Muted-2"
+    }
+  },
+  "Primary": {
+    "$type": "color",
+    "$value": {
+      "light": "#FF4A64",
+      "dark": "#FF7C8F"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Magenta/Magenta-300",
+      "dark": "Magenta/Magenta-200"
+    }
+  },
+  "Secondary": {
+    "$type": "color",
+    "$value": {
+      "light": "#FF7C8F",
+      "dark": "#B53547"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Magenta/Magenta-200",
+      "dark": "Magenta/Magenta-400"
+    }
+  },
+  "Tertiary": {
+    "$type": "color",
+    "$value": {
+      "light": "#23004E",
+      "dark": "#3A0083"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Purple/Purple-500",
+      "dark": "Purple/Purple-400"
+    }
+  },
+  "Shade": {
+    "$type": "color",
+    "$value": {
+      "light": "#B53547",
+      "dark": "#FF4A64"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Magenta/Magenta-400",
+      "dark": "Magenta/Magenta-300"
+    }
+  },
+  "Saturated": {
+    "$type": "color",
+    "$value": {
+      "light": "#FF4A64",
+      "dark": "#FF7C8F"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Magenta/Magenta-300",
+      "dark": "Magenta/Magenta-200"
+    }
+  },
+  "CTA": {
+    "$type": "color",
+    "$value": {
+      "light": "#FF4A64",
+      "dark": "#FF7C8F"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Magenta/Magenta-300",
+      "dark": "Magenta/Magenta-200"
+    }
+  }
+}

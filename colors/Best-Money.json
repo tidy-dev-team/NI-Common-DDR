@@ -1,0 +1,125 @@
+{
+  "$collection": "🟢 Best Money",
+  "$extends": "Mode",
+  "$note": "Only overridden tokens are listed. All other tokens inherit the Mode default.",
+  "Accent": {
+    "$type": "color",
+    "$value": {
+      "light": "#E8FAF4",
+      "dark": "#2E3533"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Turquoise/Turquoise-100",
+      "dark": "Turquoise/Turquoise-500-Muted-1"
+    }
+  },
+  "Accent-Subtle": {
+    "$type": "color",
+    "$value": {
+      "light": "#F7FCFB",
+      "dark": "#3D4644"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Turquoise/Turquoise-50",
+      "dark": "Turquoise/Turquoise-500-Muted-2"
+    }
+  },
+  "Primary": {
+    "$type": "color",
+    "$value": {
+      "light": "#09553D",
+      "dark": "#63DBB6"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Turquoise/Turquoise-500",
+      "dark": "Turquoise/Turquoise-200"
+    }
+  },
+  "Secondary": {
+    "$type": "color",
+    "$value": {
+      "light": "#63DBB6",
+      "dark": "#085003"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Turquoise/Turquoise-200",
+      "dark": "Green/Green-500"
+    }
+  },
+  "Tertiary": {
+    "$type": "color",
+    "$value": {
+      "light": "#16CA92",
+      "dark": "#16CA92"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Turquoise/Turquoise-300",
+      "dark": "Turquoise/Turquoise-300"
+    }
+  },
+  "Shade": {
+    "$type": "color",
+    "$value": {
+      "light": "#085003",
+      "dark": "#16CA92"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Green/Green-500",
+      "dark": "Turquoise/Turquoise-300"
+    }
+  },
+  "Saturated": {
+    "$type": "color",
+    "$value": {
+      "light": "#16CA92",
+      "dark": "#16CA92"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Turquoise/Turquoise-300",
+      "dark": "Turquoise/Turquoise-300"
+    }
+  },
+  "CTA": {
+    "$type": "color",
+    "$value": {
+      "light": "#09553D",
+      "dark": "#63DBB6"
+    },
+    "$override": {
+      "light": true,
+      "dark": true
+    },
+    "$brandTarget": {
+      "light": "Turquoise/Turquoise-500",
+      "dark": "Turquoise/Turquoise-200"
+    }
+  }
+}

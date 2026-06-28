@@ -1,0 +1,694 @@
+{
+  "Border-1": {
+    "$type": "color",
+    "$value": {
+      "light": "#D5D5D5",
+      "dark": "#5F5F5F"
+    },
+    "$description": "✅ Use for: separators, borders, dividers",
+    "$brandTarget": {
+      "light": "Grayscale/Gray-200",
+      "dark": "Grayscale/Gray-700"
+    }
+  },
+  "Error": {
+    "$type": "color",
+    "$value": {
+      "light": "#B53547",
+      "dark": "#FF7C8F"
+    },
+    "$description": "✅ Use for: error, danger, validation states",
+    "$brandTarget": {
+      "light": "Magenta/Magenta-400",
+      "dark": "Magenta/Magenta-200"
+    }
+  },
+  "Secondary": {
+    "$type": "color",
+    "$value": {
+      "light": "#63DBB6",
+      "dark": "#085003"
+    },
+    "$description": "",
+    "$brandTarget": {
+      "light": "Secondary-Light",
+      "dark": "Secondary-Dark"
+    }
+  },
+  "Info-Hover": {
+    "$type": "color",
+    "$value": {
+      "light": "#147DC2",
+      "dark": "#3AAAF4"
+    },
+    "$description": "✅ Use for: info",
+    "$brandTarget": {
+      "light": "Blue/Blue-300",
+      "dark": "Blue/Blue-250"
+    }
+  },
+  "White-Black": {
+    "$type": "color",
+    "$value": {
+      "light": "#FFFFFF",
+      "dark": "#000000"
+    },
+    "$description": "✅ Use for: white color that changes to black in dark mode",
+    "$brandTarget": {
+      "light": "Grayscale/White",
+      "dark": "Grayscale/Black"
+    }
+  },
+  "Component colors": {
+    "Reviews": {
+      "$type": "color",
+      "$value": {
+        "light": "#16CA92",
+        "dark": "#16CA92"
+      },
+      "$description": "",
+      "$brandTarget": {
+        "light": "Component colors/Reviews/Light",
+        "dark": "Component colors/Reviews/Dark"
+      }
+    },
+    "Button": {
+      "Contained": {
+        "Fg-Info": {
+          "$type": "color",
+          "$value": {
+            "light": "#FFFFFF",
+            "dark": "#000000"
+          },
+          "$description": "",
+          "$brandTarget": {
+            "light": "Component colors/Button/Contained/Fg-Light-Info",
+            "dark": "Component colors/Button/Contained/Fg-Dark-Info"
+          }
+        },
+        "Fg": {
+          "$type": "color",
+          "$value": {
+            "light": "#FFFFFF",
+            "dark": "#000000"
+          },
+          "$description": "",
+          "$brandTarget": {
+            "light": "Component colors/Button/Contained/Fg-Light",
+            "dark": "Component colors/Button/Contained/Fg-Dark"
+          }
+        }
+      },
+      "Ghost": {
+        "Fg-Hover": {
+          "$type": "color",
+          "$value": {
+            "light": "#085003",
+            "dark": "#16CA92"
+          },
+          "$description": "",
+          "$brandTarget": {
+            "light": "Component colors/Button/Ghost/Fg-Hover-Light",
+            "dark": "Component colors/Button/Ghost/Fg-Hover-Dark"
+          }
+        },
+        "Fg": {
+          "$type": "color",
+          "$value": {
+            "light": "#09553D",
+            "dark": "#63DBB6"
+          },
+          "$description": "",
+          "$brandTarget": {
+            "light": "Component colors/Button/Ghost/Fg-Light",
+            "dark": "Component colors/Button/Ghost/Fg-Dark"
+          }
+        }
+      },
+      "Outlined": {
+        "Fg-Hover": {
+          "$type": "color",
+          "$value": {
+            "light": "#085003",
+            "dark": "#16CA92"
+          },
+          "$description": "",
+          "$brandTarget": {
+            "light": "Component colors/Button/Outlined/Fg-Hover-Light",
+            "dark": "Component colors/Button/Outlined/Fg-Hover-Dark"
+          }
+        },
+        "Fg": {
+          "$type": "color",
+          "$value": {
+            "light": "#09553D",
+            "dark": "#63DBB6"
+          },
+          "$description": "",
+          "$brandTarget": {
+            "light": "Component colors/Button/Outlined/Fg-Light",
+            "dark": "Component colors/Button/Outlined/Fg-Dark"
+          }
+        }
+      }
+    },
+    "Footer-Bg": {
+      "$type": "color",
+      "$value": {
+        "light": "#09553D",
+        "dark": "#4C4C4C"
+      },
+      "$description": "",
+      "$brandTarget": {
+        "light": "Component colors/Footer/Bg-Light",
+        "dark": "Component colors/Footer/Bg-Dark"
+      }
+    },
+    "Sidebar": {
+      "Bg": {
+        "$type": "color",
+        "$value": {
+          "light": "#FFFFFF",
+          "dark": "#383838"
+        },
+        "$description": "✅ Use for: main page background",
+        "$brandTarget": {
+          "light": "Component colors/Sidebar/Bg",
+          "dark": "Component colors/Sidebar/Bg"
+        }
+      }
+    }
+  },
+  "Accent-Subtle": {
+    "$type": "color",
+    "$value": {
+      "light": "#F7FCFB",
+      "dark": "#3D4644"
+    },
+    "$description": "✅ Use for backgrounds that need to be visually separated from the rest",
+    "$brandTarget": {
+      "light": "Accent Subtle-Light",
+      "dark": "Accent Subtle-Dark"
+    }
+  },
+  "Positive": {
+    "$type": "color",
+    "$value": {
+      "light": "#0E8806",
+      "dark": "#93E28D"
+    },
+    "$description": "✅ Use for: success states",
+    "$brandTarget": {
+      "light": "Green/Green-400",
+      "dark": "Green/Green-200"
+    }
+  },
+  "Black-White": {
+    "$type": "color",
+    "$value": {
+      "light": "#000000",
+      "dark": "#FFFFFF"
+    },
+    "$description": "✅ Use for: black color that changes to white in dark mode",
+    "$brandTarget": {
+      "light": "Grayscale/Black",
+      "dark": "Grayscale/White"
+    }
+  },
+  "Level": {
+    "Down-10": {
+      "$type": "color",
+      "$value": {
+        "light": "#FFFFFF",
+        "dark": "#383838"
+      },
+      "$description": "✅ Use for: drawers, components that are on top of page background",
+      "$brandTarget": {
+        "light": "Grayscale/White",
+        "dark": "Grayscale/Gray-900"
+      }
+    },
+    "Background-Alt": {
+      "$type": "color",
+      "$value": {
+        "light": "#F9F9F9",
+        "dark": "#191919"
+      },
+      "$description": "✅ Use for: main page background alternative color 🔗 Previous name: Surface-Subtle",
+      "$brandTarget": {
+        "light": "Grayscale/Gray-50",
+        "dark": "Grayscale/Gray-1000"
+      }
+    },
+    "Down-10-Alt": {
+      "$type": "color",
+      "$value": {
+        "light": "#EEEEEE",
+        "dark": "#383838"
+      },
+      "$description": "✅ Use for: alternative background for drawers, components that are on top of page background 🔗 Previous name: Surface-2",
+      "$brandTarget": {
+        "light": "Grayscale/Gray-100",
+        "dark": "Grayscale/Gray-900"
+      }
+    },
+    "Background": {
+      "$type": "color",
+      "$value": {
+        "light": "#FFFFFF",
+        "dark": "#191919"
+      },
+      "$description": "✅ Use for: main page background",
+      "$brandTarget": {
+        "light": "Grayscale/White",
+        "dark": "Grayscale/Gray-1000"
+      }
+    },
+    "Up-20": {
+      "$type": "color",
+      "$value": {
+        "light": "#FFFFFF",
+        "dark": "#8B8B8B"
+      },
+      "$description": "✅ Use for: components closest to the user, e.g. tooltips",
+      "$brandTarget": {
+        "light": "Grayscale/White",
+        "dark": "Grayscale/Gray-500"
+      }
+    },
+    "Base": {
+      "$type": "color",
+      "$value": {
+        "light": "#FFFFFF",
+        "dark": "#4C4C4C"
+      },
+      "$description": "✅ Use for: base level components (e.g. cards) 🔗 Previous name: Surface-3",
+      "$brandTarget": {
+        "light": "Grayscale/White",
+        "dark": "Grayscale/Gray-800"
+      }
+    },
+    "Up-10": {
+      "$type": "color",
+      "$value": {
+        "light": "#FFFFFF",
+        "dark": "#717171"
+      },
+      "$description": "✅ Use for: components that are on top of cards/base level",
+      "$brandTarget": {
+        "light": "Grayscale/White",
+        "dark": "Grayscale/Gray-600"
+      }
+    },
+    "Base-Alt": {
+      "$type": "color",
+      "$value": {
+        "light": "#F9F9F9",
+        "dark": "#4C4C4C"
+      },
+      "$description": "✅ Use for: alternative background for base level components (e.g. cards)",
+      "$brandTarget": {
+        "light": "Grayscale/Gray-50",
+        "dark": "Grayscale/Gray-800"
+      }
+    },
+    "Up-20-Alt": {
+      "$type": "color",
+      "$value": {
+        "light": "#BDBDBD",
+        "dark": "#8B8B8B"
+      },
+      "$description": "✅ Use for: alternative background for components closest to the user, e.g. tooltips 🔗 Previous name: Surface-5",
+      "$brandTarget": {
+        "light": "Grayscale/Gray-300",
+        "dark": "Grayscale/Gray-500"
+      }
+    },
+    "Up-10-Alt": {
+      "$type": "color",
+      "$value": {
+        "light": "#EEEEEE",
+        "dark": "#717171"
+      },
+      "$description": "✅ Use for: alternative background for components that are on top of cards/base level 🔗 Previous name: Surface-4",
+      "$brandTarget": {
+        "light": "Grayscale/Gray-100",
+        "dark": "Grayscale/Gray-600"
+      }
+    }
+  },
+  "Saturated": {
+    "$type": "color",
+    "$value": {
+      "light": "#16CA92",
+      "dark": "#16CA92"
+    },
+    "$description": "✅ Use for: the most emphasized elements in the design, most saturated color in the brand palette",
+    "$brandTarget": {
+      "light": "Saturated-Light",
+      "dark": "Saturated-Dark"
+    }
+  },
+  "Info-Bg": {
+    "$type": "color",
+    "$value": {
+      "light": "#E8F3FB",
+      "dark": "#0C4B75"
+    },
+    "$description": "✅ Use for: info backgrounds",
+    "$brandTarget": {
+      "light": "Blue/Blue-100",
+      "dark": "Blue/Blue-500"
+    }
+  },
+  "Tertiary": {
+    "$type": "color",
+    "$value": {
+      "light": "#16CA92",
+      "dark": "#16CA92"
+    },
+    "$description": "✅ Use for: ribbon",
+    "$brandTarget": {
+      "light": "Tertiary-Light",
+      "dark": "Tertiary-Dark"
+    }
+  },
+  "Body-2": {
+    "$type": "color",
+    "$value": {
+      "light": "#383838",
+      "dark": "#D5D5D5"
+    },
+    "$description": "❌ Don't use on: Up-20, Up-20-Alt ✅ Use for: secondary text and icons",
+    "$brandTarget": {
+      "light": "Grayscale/Gray-900",
+      "dark": "Grayscale/Gray-200"
+    }
+  },
+  "Border-2": {
+    "$type": "color",
+    "$value": {
+      "light": "#E6E6E6",
+      "dark": "#383838"
+    },
+    "$description": "✅ Use for: separators, borders, dividers",
+    "$brandTarget": {
+      "light": "Grayscale/Gray-150",
+      "dark": "Grayscale/Gray-900"
+    }
+  },
+  "Body-3": {
+    "$type": "color",
+    "$value": {
+      "light": "#4C4C4C",
+      "dark": "#BDBDBD"
+    },
+    "$description": "❌ Don't use on: Up-10, Up-10-Alt, Up-20, Up-20-Alt ✅ Use for: tertiary text and icons",
+    "$brandTarget": {
+      "light": "Grayscale/Gray-800",
+      "dark": "Grayscale/Gray-300"
+    }
+  },
+  "Accent": {
+    "$type": "color",
+    "$value": {
+      "light": "#E8FAF4",
+      "dark": "#2E3533"
+    },
+    "$description": "✅ Surfaces or areas that we want to subtly differentiate visually",
+    "$brandTarget": {
+      "light": "Accent-Light",
+      "dark": "Accent-Dark"
+    }
+  },
+  "White-White": {
+    "$type": "color",
+    "$value": {
+      "light": "#FFFFFF",
+      "dark": "#FFFFFF"
+    },
+    "$description": "✅ Use for: white color in light and dark modes",
+    "$brandTarget": {
+      "light": "Grayscale/White",
+      "dark": "Grayscale/White"
+    }
+  },
+  "Shade": {
+    "$type": "color",
+    "$value": {
+      "light": "#085003",
+      "dark": "#16CA92"
+    },
+    "$description": "✅ Use for: hover states",
+    "$brandTarget": {
+      "light": "Shade-Light",
+      "dark": "Shade-Dark"
+    }
+  },
+  "Black-Black": {
+    "$type": "color",
+    "$value": {
+      "light": "#000000",
+      "dark": "#000000"
+    },
+    "$description": "✅ Use for: black color in light and dark modes",
+    "$brandTarget": {
+      "light": "Grayscale/Black",
+      "dark": "Grayscale/Black"
+    }
+  },
+  "Element": {
+    "$type": "color",
+    "$value": {
+      "light": "#FFB401",
+      "dark": "#FFCD55"
+    },
+    "$description": "",
+    "$brandTarget": {
+      "light": "Yellow/Yellow-300",
+      "dark": "Yellow/Yellow-200"
+    }
+  },
+  "Primary": {
+    "$type": "color",
+    "$value": {
+      "light": "#09553D",
+      "dark": "#63DBB6"
+    },
+    "$description": "",
+    "$brandTarget": {
+      "light": "Primary-Light",
+      "dark": "Primary-Dark"
+    }
+  },
+  "Body-4": {
+    "$type": "color",
+    "$value": {
+      "light": "#8B8B8B",
+      "dark": "#8B8B8B"
+    },
+    "$description": "❌ Don't use on: Base, Base-Alt, Down-10-Alt, Up-10, Up-10-Alt, Up-20, Up-20-Alt ✅ Use for: disabled or least prominent text and icons",
+    "$brandTarget": {
+      "light": "Grayscale/Gray-500",
+      "dark": "Grayscale/Gray-500"
+    }
+  },
+  "Severity": {
+    "Positive 🟢": {
+      "02": {
+        "$type": "color",
+        "$value": {
+          "light": "{Positive}",
+          "dark": "{Positive}"
+        },
+        "$description": "",
+        "$brandTarget": {
+          "light": "",
+          "dark": ""
+        }
+      },
+      "03": {
+        "$type": "color",
+        "$value": {
+          "light": "#BBEDB5",
+          "dark": "#D2F3CE"
+        },
+        "$description": "",
+        "$brandTarget": {
+          "light": "Green/Green-150",
+          "dark": "Green/Green-125"
+        }
+      },
+      "01": {
+        "$type": "color",
+        "$value": {
+          "light": "#085003",
+          "dark": "#0E8806"
+        },
+        "$description": "",
+        "$brandTarget": {
+          "light": "Green/Green-500",
+          "dark": "Green/Green-400"
+        }
+      }
+    },
+    "Warning 🟡": {
+      "02": {
+        "$type": "color",
+        "$value": {
+          "light": "#E87501",
+          "dark": "#FFB401"
+        },
+        "$description": "",
+        "$brandTarget": {
+          "light": "Orange/Orange-450",
+          "dark": "Yellow/Yellow-300"
+        }
+      },
+      "03": {
+        "$type": "color",
+        "$value": {
+          "light": "#FFF3D6",
+          "dark": "#FFF3D6"
+        },
+        "$description": "",
+        "$brandTarget": {
+          "light": "Yellow/Yellow-125",
+          "dark": "Yellow/Yellow-125"
+        }
+      },
+      "01": {
+        "$type": "color",
+        "$value": {
+          "light": "#B85700",
+          "dark": "#DA6700"
+        },
+        "$description": "",
+        "$brandTarget": {
+          "light": "Orange/Orange-600",
+          "dark": "Orange/Orange-500"
+        }
+      }
+    },
+    "Info 🔵": {
+      "02": {
+        "$type": "color",
+        "$value": {
+          "light": "{Info}",
+          "dark": "{Info}"
+        },
+        "$description": "",
+        "$brandTarget": {
+          "light": "",
+          "dark": ""
+        }
+      },
+      "03": {
+        "$type": "color",
+        "$value": {
+          "light": "#C2E7FF",
+          "dark": "#D6EFFF"
+        },
+        "$description": "",
+        "$brandTarget": {
+          "light": "Blue/Blue-150",
+          "dark": "Blue/Blue-125"
+        }
+      },
+      "01": {
+        "$type": "color",
+        "$value": {
+          "light": "#0C4B75",
+          "dark": "#106197"
+        },
+        "$description": "",
+        "$brandTarget": {
+          "light": "Blue/Blue-500",
+          "dark": "Blue/Blue-400"
+        }
+      }
+    },
+    "Error 🔴": {
+      "02": {
+        "$type": "color",
+        "$value": {
+          "light": "#E93E46",
+          "dark": "#F76C6E"
+        },
+        "$description": "",
+        "$brandTarget": {
+          "light": "Red/Red-500",
+          "dark": "Red/Red-400"
+        }
+      },
+      "03": {
+        "$type": "color",
+        "$value": {
+          "light": "#FAA7A7",
+          "dark": "#FFE2E2"
+        },
+        "$description": "",
+        "$brandTarget": {
+          "light": "Red/Red-200",
+          "dark": "Red/Red-100"
+        }
+      },
+      "01": {
+        "$type": "color",
+        "$value": {
+          "light": "#AE1319",
+          "dark": "#D01720"
+        },
+        "$description": "",
+        "$brandTarget": {
+          "light": "Red/Red-700",
+          "dark": "Red/Red-600"
+        }
+      }
+    }
+  },
+  "CTA": {
+    "$type": "color",
+    "$value": {
+      "light": "#09553D",
+      "dark": "#63DBB6"
+    },
+    "$description": "✅ Use for: CTA",
+    "$brandTarget": {
+      "light": "CTA-Light",
+      "dark": "CTA-Dark"
+    }
+  },
+  "Body-1": {
+    "$type": "color",
+    "$value": {
+      "light": "#191919",
+      "dark": "#EEEEEE"
+    },
+    "$description": "✅ Use for: primary text and icons",
+    "$brandTarget": {
+      "light": "Grayscale/Gray-1000",
+      "dark": "Grayscale/Gray-100"
+    }
+  },
+  "Info": {
+    "$type": "color",
+    "$value": {
+      "light": "#106197",
+      "dark": "#86CFFF"
+    },
+    "$description": "✅ Use for: info",
+    "$brandTarget": {
+      "light": "Blue/Blue-400",
+      "dark": "Blue/Blue-200"
+    }
+  },
+  "$extensions": {
+    "collection": "Mode",
+    "modes": [
+      "light",
+      "dark"
+    ],
+    "note": "Each token has separate light/dark values. Same description applies to both modes."
+  }
+}
